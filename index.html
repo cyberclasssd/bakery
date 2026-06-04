@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
+    <title>Fox and Nameless's Bakery</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://fonts.googleapis.com/css2?family=Old+Standard+TT&display=swap" rel="stylesheet">
+    <script>
+      function Verify(){
+        var checkpass = document.getElementById("pass").value;
+        if (checkpass == "reallysecurepassword") {
+        alert("Correct! Here is the super secret recipe:\n 1 cup white sugar \n ½ cup butter\n 2 eggs \n 2 teaspoons vanilla extract \n 1 ½ cups all-purpose flour \n 1 ¾ teaspoons baking powder \n ½ cup milk");
+        }
+        else {
+          alert("Haha nice try.");
+        }
+      }
+    </script>
+  </head>
+
+  <body>
+    <div id="landing-wrapper">
+      <div class="header">
+        <h1>Fox and Nameless's Bakery</h1>
+      </div>
+    </div>
+    
+    <h2>Welcome!</h2>
+    <p>Check out our selection of ready for pick-up cakes, great for dinner parties and family get togethers, and will help to make that birthday celebration a little more special.</p>
+
+
+
+<div class="loginbox">
+<div style="text-align:center">
+<p>
+Oh, you want our secret recipe? Good thing it's locked by a super secure password.</p>
+<form action="index.html" method="post">
+<input type="password" id="pass" />
+<br/>
+<input id="verify" type="submit" value="Verify" onclick="Verify(); return false;" />
+</form>
+</div>
+</div>
+
+
+    <div class="footer">
+      <p class="smalltext">Fox&trade; and&trade; Nameless&trade; Bakery&trade;
+      </p>
+    </div> 
+
+  </body>
+
+</html>
